@@ -34,8 +34,7 @@ function Bot() {
     } catch (error) {
       console.error("Error sending message:", error);
     }
-    console.log("req.body =", req.body);
-
+    console.log("User input =", input);
 
     setInput("");
     setLoading(false);
@@ -54,7 +53,7 @@ function Bot() {
       </header>
 
       {/* Chat Container */}
-      <div className="w-full max-w-lg flex flex-col h-[80vh] bg-white shadow-lg rounded-lg mt-4">
+      <div className="w-full max-w-80 flex flex-col h-[80vh] bg-white shadow-lg rounded-lg mt-4">
         {/* Chat area */}
         <div className="flex-1 overflow-y-auto p-4 space-y-2">
           {messages.map((msg, idx) => (
@@ -62,8 +61,8 @@ function Bot() {
               key={idx}
               className={`max-w-[75%] p-2 rounded-lg break-words ${
                 msg.sender === "user"
-                  ? "bg-blue-500 text-white self-end ml-auto"
-                  : "bg-gray-200 text-black self-start mr-auto"
+                  ? "bg-yellow-200 text-black self-end ml-auto"
+                  : "bg-green-200 text-black self-start mr-auto"
               }`}
             >
               {msg.text}

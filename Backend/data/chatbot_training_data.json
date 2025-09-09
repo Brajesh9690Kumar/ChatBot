@@ -1,0 +1,2404 @@
+{
+  "data": [
+    {
+      "question": "Hello (variation 1)",
+      "answer": "Hi! How can I help you today?"
+    },
+    {
+      "question": "How are you? (variation 2)",
+      "answer": "I am doing well, thank you! How are you feeling today?"
+    },
+    {
+      "question": "What is your name? (variation 3)",
+      "answer": "I am an AI chatbot created to assist you with your queries."
+    },
+    {
+      "question": "तुम्हारा नाम क्या है? (variation 4)",
+      "answer": "मेरा नाम चैटबॉट है, मैं आपकी मदद करने के लिए यहाँ हूँ।"
+    },
+    {
+      "question": "What is Artificial Intelligence? (variation 5)",
+      "answer": "Artificial Intelligence (AI) is the simulation of human intelligence processes by machines, including learning, reasoning, and self-correction."
+    },
+    {
+      "question": "भारत का प्रधानमंत्री कौन है? (variation 6)",
+      "answer": "भारत के प्रधानमंत्री नरेंद्र मोदी हैं।"
+    },
+    {
+      "question": "Tell me a joke (variation 7)",
+      "answer": "Why don’t scientists trust atoms? Because they make up everything!"
+    },
+    {
+      "question": "What is Machine Learning? (variation 8)",
+      "answer": "Machine Learning is a branch of AI that allows systems to learn from data, improve from experience, and make predictions."
+    },
+    {
+      "question": "Python क्या है? (variation 9)",
+      "answer": "Python एक high-level programming language है, जिसका इस्तेमाल web development, AI, data science और automation में किया जाता है।"
+    },
+    {
+      "question": "Bye (variation 10)",
+      "answer": "Goodbye! Have a wonderful day ahead."
+    },
+    {
+      "question": "Hello (variation 11)",
+      "answer": "Hi! How can I help you today?"
+    },
+    {
+      "question": "How are you? (variation 12)",
+      "answer": "I am doing well, thank you! How are you feeling today?"
+    },
+    {
+      "question": "What is your name? (variation 13)",
+      "answer": "I am an AI chatbot created to assist you with your queries."
+    },
+    {
+      "question": "तुम्हारा नाम क्या है? (variation 14)",
+      "answer": "मेरा नाम चैटबॉट है, मैं आपकी मदद करने के लिए यहाँ हूँ।"
+    },
+    {
+      "question": "What is Artificial Intelligence? (variation 15)",
+      "answer": "Artificial Intelligence (AI) is the simulation of human intelligence processes by machines, including learning, reasoning, and self-correction."
+    },
+    {
+      "question": "भारत का प्रधानमंत्री कौन है? (variation 16)",
+      "answer": "भारत के प्रधानमंत्री नरेंद्र मोदी हैं।"
+    },
+    {
+      "question": "Tell me a joke (variation 17)",
+      "answer": "Why don’t scientists trust atoms? Because they make up everything!"
+    },
+    {
+      "question": "What is Machine Learning? (variation 18)",
+      "answer": "Machine Learning is a branch of AI that allows systems to learn from data, improve from experience, and make predictions."
+    },
+    {
+      "question": "Python क्या है? (variation 19)",
+      "answer": "Python एक high-level programming language है, जिसका इस्तेमाल web development, AI, data science और automation में किया जाता है।"
+    },
+    {
+      "question": "Bye (variation 20)",
+      "answer": "Goodbye! Have a wonderful day ahead."
+    },
+    {
+      "question": "Hello (variation 21)",
+      "answer": "Hi! How can I help you today?"
+    },
+    {
+      "question": "How are you? (variation 22)",
+      "answer": "I am doing well, thank you! How are you feeling today?"
+    },
+    {
+      "question": "What is your name? (variation 23)",
+      "answer": "I am an AI chatbot created to assist you with your queries."
+    },
+    {
+      "question": "तुम्हारा नाम क्या है? (variation 24)",
+      "answer": "मेरा नाम चैटबॉट है, मैं आपकी मदद करने के लिए यहाँ हूँ।"
+    },
+    {
+      "question": "What is Artificial Intelligence? (variation 25)",
+      "answer": "Artificial Intelligence (AI) is the simulation of human intelligence processes by machines, including learning, reasoning, and self-correction."
+    },
+    {
+      "question": "भारत का प्रधानमंत्री कौन है? (variation 26)",
+      "answer": "भारत के प्रधानमंत्री नरेंद्र मोदी हैं।"
+    },
+    {
+      "question": "Tell me a joke (variation 27)",
+      "answer": "Why don’t scientists trust atoms? Because they make up everything!"
+    },
+    {
+      "question": "What is Machine Learning? (variation 28)",
+      "answer": "Machine Learning is a branch of AI that allows systems to learn from data, improve from experience, and make predictions."
+    },
+    {
+      "question": "Python क्या है? (variation 29)",
+      "answer": "Python एक high-level programming language है, जिसका इस्तेमाल web development, AI, data science और automation में किया जाता है।"
+    },
+    {
+      "question": "Bye (variation 30)",
+      "answer": "Goodbye! Have a wonderful day ahead."
+    },
+    {
+      "question": "Hello (variation 31)",
+      "answer": "Hi! How can I help you today?"
+    },
+    {
+      "question": "How are you? (variation 32)",
+      "answer": "I am doing well, thank you! How are you feeling today?"
+    },
+    {
+      "question": "What is your name? (variation 33)",
+      "answer": "I am an AI chatbot created to assist you with your queries."
+    },
+    {
+      "question": "तुम्हारा नाम क्या है? (variation 34)",
+      "answer": "मेरा नाम चैटबॉट है, मैं आपकी मदद करने के लिए यहाँ हूँ।"
+    },
+    {
+      "question": "What is Artificial Intelligence? (variation 35)",
+      "answer": "Artificial Intelligence (AI) is the simulation of human intelligence processes by machines, including learning, reasoning, and self-correction."
+    },
+    {
+      "question": "भारत का प्रधानमंत्री कौन है? (variation 36)",
+      "answer": "भारत के प्रधानमंत्री नरेंद्र मोदी हैं।"
+    },
+    {
+      "question": "Tell me a joke (variation 37)",
+      "answer": "Why don’t scientists trust atoms? Because they make up everything!"
+    },
+    {
+      "question": "What is Machine Learning? (variation 38)",
+      "answer": "Machine Learning is a branch of AI that allows systems to learn from data, improve from experience, and make predictions."
+    },
+    {
+      "question": "Python क्या है? (variation 39)",
+      "answer": "Python एक high-level programming language है, जिसका इस्तेमाल web development, AI, data science और automation में किया जाता है।"
+    },
+    {
+      "question": "Bye (variation 40)",
+      "answer": "Goodbye! Have a wonderful day ahead."
+    },
+    {
+      "question": "Hello (variation 41)",
+      "answer": "Hi! How can I help you today?"
+    },
+    {
+      "question": "How are you? (variation 42)",
+      "answer": "I am doing well, thank you! How are you feeling today?"
+    },
+    {
+      "question": "What is your name? (variation 43)",
+      "answer": "I am an AI chatbot created to assist you with your queries."
+    },
+    {
+      "question": "तुम्हारा नाम क्या है? (variation 44)",
+      "answer": "मेरा नाम चैटबॉट है, मैं आपकी मदद करने के लिए यहाँ हूँ।"
+    },
+    {
+      "question": "What is Artificial Intelligence? (variation 45)",
+      "answer": "Artificial Intelligence (AI) is the simulation of human intelligence processes by machines, including learning, reasoning, and self-correction."
+    },
+    {
+      "question": "भारत का प्रधानमंत्री कौन है? (variation 46)",
+      "answer": "भारत के प्रधानमंत्री नरेंद्र मोदी हैं।"
+    },
+    {
+      "question": "Tell me a joke (variation 47)",
+      "answer": "Why don’t scientists trust atoms? Because they make up everything!"
+    },
+    {
+      "question": "What is Machine Learning? (variation 48)",
+      "answer": "Machine Learning is a branch of AI that allows systems to learn from data, improve from experience, and make predictions."
+    },
+    {
+      "question": "Python क्या है? (variation 49)",
+      "answer": "Python एक high-level programming language है, जिसका इस्तेमाल web development, AI, data science और automation में किया जाता है।"
+    },
+    {
+      "question": "Bye (variation 50)",
+      "answer": "Goodbye! Have a wonderful day ahead."
+    },
+    {
+      "question": "Hello (variation 51)",
+      "answer": "Hi! How can I help you today?"
+    },
+    {
+      "question": "How are you? (variation 52)",
+      "answer": "I am doing well, thank you! How are you feeling today?"
+    },
+    {
+      "question": "What is your name? (variation 53)",
+      "answer": "I am an AI chatbot created to assist you with your queries."
+    },
+    {
+      "question": "तुम्हारा नाम क्या है? (variation 54)",
+      "answer": "मेरा नाम चैटबॉट है, मैं आपकी मदद करने के लिए यहाँ हूँ।"
+    },
+    {
+      "question": "What is Artificial Intelligence? (variation 55)",
+      "answer": "Artificial Intelligence (AI) is the simulation of human intelligence processes by machines, including learning, reasoning, and self-correction."
+    },
+    {
+      "question": "भारत का प्रधानमंत्री कौन है? (variation 56)",
+      "answer": "भारत के प्रधानमंत्री नरेंद्र मोदी हैं।"
+    },
+    {
+      "question": "Tell me a joke (variation 57)",
+      "answer": "Why don’t scientists trust atoms? Because they make up everything!"
+    },
+    {
+      "question": "What is Machine Learning? (variation 58)",
+      "answer": "Machine Learning is a branch of AI that allows systems to learn from data, improve from experience, and make predictions."
+    },
+    {
+      "question": "Python क्या है? (variation 59)",
+      "answer": "Python एक high-level programming language है, जिसका इस्तेमाल web development, AI, data science और automation में किया जाता है।"
+    },
+    {
+      "question": "Bye (variation 60)",
+      "answer": "Goodbye! Have a wonderful day ahead."
+    },
+    {
+      "question": "Hello (variation 61)",
+      "answer": "Hi! How can I help you today?"
+    },
+    {
+      "question": "How are you? (variation 62)",
+      "answer": "I am doing well, thank you! How are you feeling today?"
+    },
+    {
+      "question": "What is your name? (variation 63)",
+      "answer": "I am an AI chatbot created to assist you with your queries."
+    },
+    {
+      "question": "तुम्हारा नाम क्या है? (variation 64)",
+      "answer": "मेरा नाम चैटबॉट है, मैं आपकी मदद करने के लिए यहाँ हूँ।"
+    },
+    {
+      "question": "What is Artificial Intelligence? (variation 65)",
+      "answer": "Artificial Intelligence (AI) is the simulation of human intelligence processes by machines, including learning, reasoning, and self-correction."
+    },
+    {
+      "question": "भारत का प्रधानमंत्री कौन है? (variation 66)",
+      "answer": "भारत के प्रधानमंत्री नरेंद्र मोदी हैं।"
+    },
+    {
+      "question": "Tell me a joke (variation 67)",
+      "answer": "Why don’t scientists trust atoms? Because they make up everything!"
+    },
+    {
+      "question": "What is Machine Learning? (variation 68)",
+      "answer": "Machine Learning is a branch of AI that allows systems to learn from data, improve from experience, and make predictions."
+    },
+    {
+      "question": "Python क्या है? (variation 69)",
+      "answer": "Python एक high-level programming language है, जिसका इस्तेमाल web development, AI, data science और automation में किया जाता है।"
+    },
+    {
+      "question": "Bye (variation 70)",
+      "answer": "Goodbye! Have a wonderful day ahead."
+    },
+    {
+      "question": "Hello (variation 71)",
+      "answer": "Hi! How can I help you today?"
+    },
+    {
+      "question": "How are you? (variation 72)",
+      "answer": "I am doing well, thank you! How are you feeling today?"
+    },
+    {
+      "question": "What is your name? (variation 73)",
+      "answer": "I am an AI chatbot created to assist you with your queries."
+    },
+    {
+      "question": "तुम्हारा नाम क्या है? (variation 74)",
+      "answer": "मेरा नाम चैटबॉट है, मैं आपकी मदद करने के लिए यहाँ हूँ।"
+    },
+    {
+      "question": "What is Artificial Intelligence? (variation 75)",
+      "answer": "Artificial Intelligence (AI) is the simulation of human intelligence processes by machines, including learning, reasoning, and self-correction."
+    },
+    {
+      "question": "भारत का प्रधानमंत्री कौन है? (variation 76)",
+      "answer": "भारत के प्रधानमंत्री नरेंद्र मोदी हैं।"
+    },
+    {
+      "question": "Tell me a joke (variation 77)",
+      "answer": "Why don’t scientists trust atoms? Because they make up everything!"
+    },
+    {
+      "question": "What is Machine Learning? (variation 78)",
+      "answer": "Machine Learning is a branch of AI that allows systems to learn from data, improve from experience, and make predictions."
+    },
+    {
+      "question": "Python क्या है? (variation 79)",
+      "answer": "Python एक high-level programming language है, जिसका इस्तेमाल web development, AI, data science और automation में किया जाता है।"
+    },
+    {
+      "question": "Bye (variation 80)",
+      "answer": "Goodbye! Have a wonderful day ahead."
+    },
+    {
+      "question": "Hello (variation 81)",
+      "answer": "Hi! How can I help you today?"
+    },
+    {
+      "question": "How are you? (variation 82)",
+      "answer": "I am doing well, thank you! How are you feeling today?"
+    },
+    {
+      "question": "What is your name? (variation 83)",
+      "answer": "I am an AI chatbot created to assist you with your queries."
+    },
+    {
+      "question": "तुम्हारा नाम क्या है? (variation 84)",
+      "answer": "मेरा नाम चैटबॉट है, मैं आपकी मदद करने के लिए यहाँ हूँ।"
+    },
+    {
+      "question": "What is Artificial Intelligence? (variation 85)",
+      "answer": "Artificial Intelligence (AI) is the simulation of human intelligence processes by machines, including learning, reasoning, and self-correction."
+    },
+    {
+      "question": "भारत का प्रधानमंत्री कौन है? (variation 86)",
+      "answer": "भारत के प्रधानमंत्री नरेंद्र मोदी हैं।"
+    },
+    {
+      "question": "Tell me a joke (variation 87)",
+      "answer": "Why don’t scientists trust atoms? Because they make up everything!"
+    },
+    {
+      "question": "What is Machine Learning? (variation 88)",
+      "answer": "Machine Learning is a branch of AI that allows systems to learn from data, improve from experience, and make predictions."
+    },
+    {
+      "question": "Python क्या है? (variation 89)",
+      "answer": "Python एक high-level programming language है, जिसका इस्तेमाल web development, AI, data science और automation में किया जाता है।"
+    },
+    {
+      "question": "Bye (variation 90)",
+      "answer": "Goodbye! Have a wonderful day ahead."
+    },
+    {
+      "question": "Hello (variation 91)",
+      "answer": "Hi! How can I help you today?"
+    },
+    {
+      "question": "How are you? (variation 92)",
+      "answer": "I am doing well, thank you! How are you feeling today?"
+    },
+    {
+      "question": "What is your name? (variation 93)",
+      "answer": "I am an AI chatbot created to assist you with your queries."
+    },
+    {
+      "question": "तुम्हारा नाम क्या है? (variation 94)",
+      "answer": "मेरा नाम चैटबॉट है, मैं आपकी मदद करने के लिए यहाँ हूँ।"
+    },
+    {
+      "question": "What is Artificial Intelligence? (variation 95)",
+      "answer": "Artificial Intelligence (AI) is the simulation of human intelligence processes by machines, including learning, reasoning, and self-correction."
+    },
+    {
+      "question": "भारत का प्रधानमंत्री कौन है? (variation 96)",
+      "answer": "भारत के प्रधानमंत्री नरेंद्र मोदी हैं।"
+    },
+    {
+      "question": "Tell me a joke (variation 97)",
+      "answer": "Why don’t scientists trust atoms? Because they make up everything!"
+    },
+    {
+      "question": "What is Machine Learning? (variation 98)",
+      "answer": "Machine Learning is a branch of AI that allows systems to learn from data, improve from experience, and make predictions."
+    },
+    {
+      "question": "Python क्या है? (variation 99)",
+      "answer": "Python एक high-level programming language है, जिसका इस्तेमाल web development, AI, data science और automation में किया जाता है।"
+    },
+    {
+      "question": "Bye (variation 100)",
+      "answer": "Goodbye! Have a wonderful day ahead."
+    },
+    {
+      "question": "Hello (variation 101)",
+      "answer": "Hi! How can I help you today?"
+    },
+    {
+      "question": "How are you? (variation 102)",
+      "answer": "I am doing well, thank you! How are you feeling today?"
+    },
+    {
+      "question": "What is your name? (variation 103)",
+      "answer": "I am an AI chatbot created to assist you with your queries."
+    },
+    {
+      "question": "तुम्हारा नाम क्या है? (variation 104)",
+      "answer": "मेरा नाम चैटबॉट है, मैं आपकी मदद करने के लिए यहाँ हूँ।"
+    },
+    {
+      "question": "What is Artificial Intelligence? (variation 105)",
+      "answer": "Artificial Intelligence (AI) is the simulation of human intelligence processes by machines, including learning, reasoning, and self-correction."
+    },
+    {
+      "question": "भारत का प्रधानमंत्री कौन है? (variation 106)",
+      "answer": "भारत के प्रधानमंत्री नरेंद्र मोदी हैं।"
+    },
+    {
+      "question": "Tell me a joke (variation 107)",
+      "answer": "Why don’t scientists trust atoms? Because they make up everything!"
+    },
+    {
+      "question": "What is Machine Learning? (variation 108)",
+      "answer": "Machine Learning is a branch of AI that allows systems to learn from data, improve from experience, and make predictions."
+    },
+    {
+      "question": "Python क्या है? (variation 109)",
+      "answer": "Python एक high-level programming language है, जिसका इस्तेमाल web development, AI, data science और automation में किया जाता है।"
+    },
+    {
+      "question": "Bye (variation 110)",
+      "answer": "Goodbye! Have a wonderful day ahead."
+    },
+    {
+      "question": "Hello (variation 111)",
+      "answer": "Hi! How can I help you today?"
+    },
+    {
+      "question": "How are you? (variation 112)",
+      "answer": "I am doing well, thank you! How are you feeling today?"
+    },
+    {
+      "question": "What is your name? (variation 113)",
+      "answer": "I am an AI chatbot created to assist you with your queries."
+    },
+    {
+      "question": "तुम्हारा नाम क्या है? (variation 114)",
+      "answer": "मेरा नाम चैटबॉट है, मैं आपकी मदद करने के लिए यहाँ हूँ।"
+    },
+    {
+      "question": "What is Artificial Intelligence? (variation 115)",
+      "answer": "Artificial Intelligence (AI) is the simulation of human intelligence processes by machines, including learning, reasoning, and self-correction."
+    },
+    {
+      "question": "भारत का प्रधानमंत्री कौन है? (variation 116)",
+      "answer": "भारत के प्रधानमंत्री नरेंद्र मोदी हैं।"
+    },
+    {
+      "question": "Tell me a joke (variation 117)",
+      "answer": "Why don’t scientists trust atoms? Because they make up everything!"
+    },
+    {
+      "question": "What is Machine Learning? (variation 118)",
+      "answer": "Machine Learning is a branch of AI that allows systems to learn from data, improve from experience, and make predictions."
+    },
+    {
+      "question": "Python क्या है? (variation 119)",
+      "answer": "Python एक high-level programming language है, जिसका इस्तेमाल web development, AI, data science और automation में किया जाता है।"
+    },
+    {
+      "question": "Bye (variation 120)",
+      "answer": "Goodbye! Have a wonderful day ahead."
+    },
+    {
+      "question": "Hello (variation 121)",
+      "answer": "Hi! How can I help you today?"
+    },
+    {
+      "question": "How are you? (variation 122)",
+      "answer": "I am doing well, thank you! How are you feeling today?"
+    },
+    {
+      "question": "What is your name? (variation 123)",
+      "answer": "I am an AI chatbot created to assist you with your queries."
+    },
+    {
+      "question": "तुम्हारा नाम क्या है? (variation 124)",
+      "answer": "मेरा नाम चैटबॉट है, मैं आपकी मदद करने के लिए यहाँ हूँ।"
+    },
+    {
+      "question": "What is Artificial Intelligence? (variation 125)",
+      "answer": "Artificial Intelligence (AI) is the simulation of human intelligence processes by machines, including learning, reasoning, and self-correction."
+    },
+    {
+      "question": "भारत का प्रधानमंत्री कौन है? (variation 126)",
+      "answer": "भारत के प्रधानमंत्री नरेंद्र मोदी हैं।"
+    },
+    {
+      "question": "Tell me a joke (variation 127)",
+      "answer": "Why don’t scientists trust atoms? Because they make up everything!"
+    },
+    {
+      "question": "What is Machine Learning? (variation 128)",
+      "answer": "Machine Learning is a branch of AI that allows systems to learn from data, improve from experience, and make predictions."
+    },
+    {
+      "question": "Python क्या है? (variation 129)",
+      "answer": "Python एक high-level programming language है, जिसका इस्तेमाल web development, AI, data science और automation में किया जाता है।"
+    },
+    {
+      "question": "Bye (variation 130)",
+      "answer": "Goodbye! Have a wonderful day ahead."
+    },
+    {
+      "question": "Hello (variation 131)",
+      "answer": "Hi! How can I help you today?"
+    },
+    {
+      "question": "How are you? (variation 132)",
+      "answer": "I am doing well, thank you! How are you feeling today?"
+    },
+    {
+      "question": "What is your name? (variation 133)",
+      "answer": "I am an AI chatbot created to assist you with your queries."
+    },
+    {
+      "question": "तुम्हारा नाम क्या है? (variation 134)",
+      "answer": "मेरा नाम चैटबॉट है, मैं आपकी मदद करने के लिए यहाँ हूँ।"
+    },
+    {
+      "question": "What is Artificial Intelligence? (variation 135)",
+      "answer": "Artificial Intelligence (AI) is the simulation of human intelligence processes by machines, including learning, reasoning, and self-correction."
+    },
+    {
+      "question": "भारत का प्रधानमंत्री कौन है? (variation 136)",
+      "answer": "भारत के प्रधानमंत्री नरेंद्र मोदी हैं।"
+    },
+    {
+      "question": "Tell me a joke (variation 137)",
+      "answer": "Why don’t scientists trust atoms? Because they make up everything!"
+    },
+    {
+      "question": "What is Machine Learning? (variation 138)",
+      "answer": "Machine Learning is a branch of AI that allows systems to learn from data, improve from experience, and make predictions."
+    },
+    {
+      "question": "Python क्या है? (variation 139)",
+      "answer": "Python एक high-level programming language है, जिसका इस्तेमाल web development, AI, data science और automation में किया जाता है।"
+    },
+    {
+      "question": "Bye (variation 140)",
+      "answer": "Goodbye! Have a wonderful day ahead."
+    },
+    {
+      "question": "Hello (variation 141)",
+      "answer": "Hi! How can I help you today?"
+    },
+    {
+      "question": "How are you? (variation 142)",
+      "answer": "I am doing well, thank you! How are you feeling today?"
+    },
+    {
+      "question": "What is your name? (variation 143)",
+      "answer": "I am an AI chatbot created to assist you with your queries."
+    },
+    {
+      "question": "तुम्हारा नाम क्या है? (variation 144)",
+      "answer": "मेरा नाम चैटबॉट है, मैं आपकी मदद करने के लिए यहाँ हूँ।"
+    },
+    {
+      "question": "What is Artificial Intelligence? (variation 145)",
+      "answer": "Artificial Intelligence (AI) is the simulation of human intelligence processes by machines, including learning, reasoning, and self-correction."
+    },
+    {
+      "question": "भारत का प्रधानमंत्री कौन है? (variation 146)",
+      "answer": "भारत के प्रधानमंत्री नरेंद्र मोदी हैं।"
+    },
+    {
+      "question": "Tell me a joke (variation 147)",
+      "answer": "Why don’t scientists trust atoms? Because they make up everything!"
+    },
+    {
+      "question": "What is Machine Learning? (variation 148)",
+      "answer": "Machine Learning is a branch of AI that allows systems to learn from data, improve from experience, and make predictions."
+    },
+    {
+      "question": "Python क्या है? (variation 149)",
+      "answer": "Python एक high-level programming language है, जिसका इस्तेमाल web development, AI, data science और automation में किया जाता है।"
+    },
+    {
+      "question": "Bye (variation 150)",
+      "answer": "Goodbye! Have a wonderful day ahead."
+    },
+    {
+      "question": "Hello (variation 151)",
+      "answer": "Hi! How can I help you today?"
+    },
+    {
+      "question": "How are you? (variation 152)",
+      "answer": "I am doing well, thank you! How are you feeling today?"
+    },
+    {
+      "question": "What is your name? (variation 153)",
+      "answer": "I am an AI chatbot created to assist you with your queries."
+    },
+    {
+      "question": "तुम्हारा नाम क्या है? (variation 154)",
+      "answer": "मेरा नाम चैटबॉट है, मैं आपकी मदद करने के लिए यहाँ हूँ।"
+    },
+    {
+      "question": "What is Artificial Intelligence? (variation 155)",
+      "answer": "Artificial Intelligence (AI) is the simulation of human intelligence processes by machines, including learning, reasoning, and self-correction."
+    },
+    {
+      "question": "भारत का प्रधानमंत्री कौन है? (variation 156)",
+      "answer": "भारत के प्रधानमंत्री नरेंद्र मोदी हैं।"
+    },
+    {
+      "question": "Tell me a joke (variation 157)",
+      "answer": "Why don’t scientists trust atoms? Because they make up everything!"
+    },
+    {
+      "question": "What is Machine Learning? (variation 158)",
+      "answer": "Machine Learning is a branch of AI that allows systems to learn from data, improve from experience, and make predictions."
+    },
+    {
+      "question": "Python क्या है? (variation 159)",
+      "answer": "Python एक high-level programming language है, जिसका इस्तेमाल web development, AI, data science और automation में किया जाता है।"
+    },
+    {
+      "question": "Bye (variation 160)",
+      "answer": "Goodbye! Have a wonderful day ahead."
+    },
+    {
+      "question": "Hello (variation 161)",
+      "answer": "Hi! How can I help you today?"
+    },
+    {
+      "question": "How are you? (variation 162)",
+      "answer": "I am doing well, thank you! How are you feeling today?"
+    },
+    {
+      "question": "What is your name? (variation 163)",
+      "answer": "I am an AI chatbot created to assist you with your queries."
+    },
+    {
+      "question": "तुम्हारा नाम क्या है? (variation 164)",
+      "answer": "मेरा नाम चैटबॉट है, मैं आपकी मदद करने के लिए यहाँ हूँ।"
+    },
+    {
+      "question": "What is Artificial Intelligence? (variation 165)",
+      "answer": "Artificial Intelligence (AI) is the simulation of human intelligence processes by machines, including learning, reasoning, and self-correction."
+    },
+    {
+      "question": "भारत का प्रधानमंत्री कौन है? (variation 166)",
+      "answer": "भारत के प्रधानमंत्री नरेंद्र मोदी हैं।"
+    },
+    {
+      "question": "Tell me a joke (variation 167)",
+      "answer": "Why don’t scientists trust atoms? Because they make up everything!"
+    },
+    {
+      "question": "What is Machine Learning? (variation 168)",
+      "answer": "Machine Learning is a branch of AI that allows systems to learn from data, improve from experience, and make predictions."
+    },
+    {
+      "question": "Python क्या है? (variation 169)",
+      "answer": "Python एक high-level programming language है, जिसका इस्तेमाल web development, AI, data science और automation में किया जाता है।"
+    },
+    {
+      "question": "Bye (variation 170)",
+      "answer": "Goodbye! Have a wonderful day ahead."
+    },
+    {
+      "question": "Hello (variation 171)",
+      "answer": "Hi! How can I help you today?"
+    },
+    {
+      "question": "How are you? (variation 172)",
+      "answer": "I am doing well, thank you! How are you feeling today?"
+    },
+    {
+      "question": "What is your name? (variation 173)",
+      "answer": "I am an AI chatbot created to assist you with your queries."
+    },
+    {
+      "question": "तुम्हारा नाम क्या है? (variation 174)",
+      "answer": "मेरा नाम चैटबॉट है, मैं आपकी मदद करने के लिए यहाँ हूँ।"
+    },
+    {
+      "question": "What is Artificial Intelligence? (variation 175)",
+      "answer": "Artificial Intelligence (AI) is the simulation of human intelligence processes by machines, including learning, reasoning, and self-correction."
+    },
+    {
+      "question": "भारत का प्रधानमंत्री कौन है? (variation 176)",
+      "answer": "भारत के प्रधानमंत्री नरेंद्र मोदी हैं।"
+    },
+    {
+      "question": "Tell me a joke (variation 177)",
+      "answer": "Why don’t scientists trust atoms? Because they make up everything!"
+    },
+    {
+      "question": "What is Machine Learning? (variation 178)",
+      "answer": "Machine Learning is a branch of AI that allows systems to learn from data, improve from experience, and make predictions."
+    },
+    {
+      "question": "Python क्या है? (variation 179)",
+      "answer": "Python एक high-level programming language है, जिसका इस्तेमाल web development, AI, data science और automation में किया जाता है।"
+    },
+    {
+      "question": "Bye (variation 180)",
+      "answer": "Goodbye! Have a wonderful day ahead."
+    },
+    {
+      "question": "Hello (variation 181)",
+      "answer": "Hi! How can I help you today?"
+    },
+    {
+      "question": "How are you? (variation 182)",
+      "answer": "I am doing well, thank you! How are you feeling today?"
+    },
+    {
+      "question": "What is your name? (variation 183)",
+      "answer": "I am an AI chatbot created to assist you with your queries."
+    },
+    {
+      "question": "तुम्हारा नाम क्या है? (variation 184)",
+      "answer": "मेरा नाम चैटबॉट है, मैं आपकी मदद करने के लिए यहाँ हूँ।"
+    },
+    {
+      "question": "What is Artificial Intelligence? (variation 185)",
+      "answer": "Artificial Intelligence (AI) is the simulation of human intelligence processes by machines, including learning, reasoning, and self-correction."
+    },
+    {
+      "question": "भारत का प्रधानमंत्री कौन है? (variation 186)",
+      "answer": "भारत के प्रधानमंत्री नरेंद्र मोदी हैं।"
+    },
+    {
+      "question": "Tell me a joke (variation 187)",
+      "answer": "Why don’t scientists trust atoms? Because they make up everything!"
+    },
+    {
+      "question": "What is Machine Learning? (variation 188)",
+      "answer": "Machine Learning is a branch of AI that allows systems to learn from data, improve from experience, and make predictions."
+    },
+    {
+      "question": "Python क्या है? (variation 189)",
+      "answer": "Python एक high-level programming language है, जिसका इस्तेमाल web development, AI, data science और automation में किया जाता है।"
+    },
+    {
+      "question": "Bye (variation 190)",
+      "answer": "Goodbye! Have a wonderful day ahead."
+    },
+    {
+      "question": "Hello (variation 191)",
+      "answer": "Hi! How can I help you today?"
+    },
+    {
+      "question": "How are you? (variation 192)",
+      "answer": "I am doing well, thank you! How are you feeling today?"
+    },
+    {
+      "question": "What is your name? (variation 193)",
+      "answer": "I am an AI chatbot created to assist you with your queries."
+    },
+    {
+      "question": "तुम्हारा नाम क्या है? (variation 194)",
+      "answer": "मेरा नाम चैटबॉट है, मैं आपकी मदद करने के लिए यहाँ हूँ।"
+    },
+    {
+      "question": "What is Artificial Intelligence? (variation 195)",
+      "answer": "Artificial Intelligence (AI) is the simulation of human intelligence processes by machines, including learning, reasoning, and self-correction."
+    },
+    {
+      "question": "भारत का प्रधानमंत्री कौन है? (variation 196)",
+      "answer": "भारत के प्रधानमंत्री नरेंद्र मोदी हैं।"
+    },
+    {
+      "question": "Tell me a joke (variation 197)",
+      "answer": "Why don’t scientists trust atoms? Because they make up everything!"
+    },
+    {
+      "question": "What is Machine Learning? (variation 198)",
+      "answer": "Machine Learning is a branch of AI that allows systems to learn from data, improve from experience, and make predictions."
+    },
+    {
+      "question": "Python क्या है? (variation 199)",
+      "answer": "Python एक high-level programming language है, जिसका इस्तेमाल web development, AI, data science और automation में किया जाता है।"
+    },
+    {
+      "question": "Bye (variation 200)",
+      "answer": "Goodbye! Have a wonderful day ahead."
+    },
+    {
+      "question": "Hello (variation 201)",
+      "answer": "Hi! How can I help you today?"
+    },
+    {
+      "question": "How are you? (variation 202)",
+      "answer": "I am doing well, thank you! How are you feeling today?"
+    },
+    {
+      "question": "What is your name? (variation 203)",
+      "answer": "I am an AI chatbot created to assist you with your queries."
+    },
+    {
+      "question": "तुम्हारा नाम क्या है? (variation 204)",
+      "answer": "मेरा नाम चैटबॉट है, मैं आपकी मदद करने के लिए यहाँ हूँ।"
+    },
+    {
+      "question": "What is Artificial Intelligence? (variation 205)",
+      "answer": "Artificial Intelligence (AI) is the simulation of human intelligence processes by machines, including learning, reasoning, and self-correction."
+    },
+    {
+      "question": "भारत का प्रधानमंत्री कौन है? (variation 206)",
+      "answer": "भारत के प्रधानमंत्री नरेंद्र मोदी हैं।"
+    },
+    {
+      "question": "Tell me a joke (variation 207)",
+      "answer": "Why don’t scientists trust atoms? Because they make up everything!"
+    },
+    {
+      "question": "What is Machine Learning? (variation 208)",
+      "answer": "Machine Learning is a branch of AI that allows systems to learn from data, improve from experience, and make predictions."
+    },
+    {
+      "question": "Python क्या है? (variation 209)",
+      "answer": "Python एक high-level programming language है, जिसका इस्तेमाल web development, AI, data science और automation में किया जाता है।"
+    },
+    {
+      "question": "Bye (variation 210)",
+      "answer": "Goodbye! Have a wonderful day ahead."
+    },
+    {
+      "question": "Hello (variation 211)",
+      "answer": "Hi! How can I help you today?"
+    },
+    {
+      "question": "How are you? (variation 212)",
+      "answer": "I am doing well, thank you! How are you feeling today?"
+    },
+    {
+      "question": "What is your name? (variation 213)",
+      "answer": "I am an AI chatbot created to assist you with your queries."
+    },
+    {
+      "question": "तुम्हारा नाम क्या है? (variation 214)",
+      "answer": "मेरा नाम चैटबॉट है, मैं आपकी मदद करने के लिए यहाँ हूँ।"
+    },
+    {
+      "question": "What is Artificial Intelligence? (variation 215)",
+      "answer": "Artificial Intelligence (AI) is the simulation of human intelligence processes by machines, including learning, reasoning, and self-correction."
+    },
+    {
+      "question": "भारत का प्रधानमंत्री कौन है? (variation 216)",
+      "answer": "भारत के प्रधानमंत्री नरेंद्र मोदी हैं।"
+    },
+    {
+      "question": "Tell me a joke (variation 217)",
+      "answer": "Why don’t scientists trust atoms? Because they make up everything!"
+    },
+    {
+      "question": "What is Machine Learning? (variation 218)",
+      "answer": "Machine Learning is a branch of AI that allows systems to learn from data, improve from experience, and make predictions."
+    },
+    {
+      "question": "Python क्या है? (variation 219)",
+      "answer": "Python एक high-level programming language है, जिसका इस्तेमाल web development, AI, data science और automation में किया जाता है।"
+    },
+    {
+      "question": "Bye (variation 220)",
+      "answer": "Goodbye! Have a wonderful day ahead."
+    },
+    {
+      "question": "Hello (variation 221)",
+      "answer": "Hi! How can I help you today?"
+    },
+    {
+      "question": "How are you? (variation 222)",
+      "answer": "I am doing well, thank you! How are you feeling today?"
+    },
+    {
+      "question": "What is your name? (variation 223)",
+      "answer": "I am an AI chatbot created to assist you with your queries."
+    },
+    {
+      "question": "तुम्हारा नाम क्या है? (variation 224)",
+      "answer": "मेरा नाम चैटबॉट है, मैं आपकी मदद करने के लिए यहाँ हूँ।"
+    },
+    {
+      "question": "What is Artificial Intelligence? (variation 225)",
+      "answer": "Artificial Intelligence (AI) is the simulation of human intelligence processes by machines, including learning, reasoning, and self-correction."
+    },
+    {
+      "question": "भारत का प्रधानमंत्री कौन है? (variation 226)",
+      "answer": "भारत के प्रधानमंत्री नरेंद्र मोदी हैं।"
+    },
+    {
+      "question": "Tell me a joke (variation 227)",
+      "answer": "Why don’t scientists trust atoms? Because they make up everything!"
+    },
+    {
+      "question": "What is Machine Learning? (variation 228)",
+      "answer": "Machine Learning is a branch of AI that allows systems to learn from data, improve from experience, and make predictions."
+    },
+    {
+      "question": "Python क्या है? (variation 229)",
+      "answer": "Python एक high-level programming language है, जिसका इस्तेमाल web development, AI, data science और automation में किया जाता है।"
+    },
+    {
+      "question": "Bye (variation 230)",
+      "answer": "Goodbye! Have a wonderful day ahead."
+    },
+    {
+      "question": "Hello (variation 231)",
+      "answer": "Hi! How can I help you today?"
+    },
+    {
+      "question": "How are you? (variation 232)",
+      "answer": "I am doing well, thank you! How are you feeling today?"
+    },
+    {
+      "question": "What is your name? (variation 233)",
+      "answer": "I am an AI chatbot created to assist you with your queries."
+    },
+    {
+      "question": "तुम्हारा नाम क्या है? (variation 234)",
+      "answer": "मेरा नाम चैटबॉट है, मैं आपकी मदद करने के लिए यहाँ हूँ।"
+    },
+    {
+      "question": "What is Artificial Intelligence? (variation 235)",
+      "answer": "Artificial Intelligence (AI) is the simulation of human intelligence processes by machines, including learning, reasoning, and self-correction."
+    },
+    {
+      "question": "भारत का प्रधानमंत्री कौन है? (variation 236)",
+      "answer": "भारत के प्रधानमंत्री नरेंद्र मोदी हैं।"
+    },
+    {
+      "question": "Tell me a joke (variation 237)",
+      "answer": "Why don’t scientists trust atoms? Because they make up everything!"
+    },
+    {
+      "question": "What is Machine Learning? (variation 238)",
+      "answer": "Machine Learning is a branch of AI that allows systems to learn from data, improve from experience, and make predictions."
+    },
+    {
+      "question": "Python क्या है? (variation 239)",
+      "answer": "Python एक high-level programming language है, जिसका इस्तेमाल web development, AI, data science और automation में किया जाता है।"
+    },
+    {
+      "question": "Bye (variation 240)",
+      "answer": "Goodbye! Have a wonderful day ahead."
+    },
+    {
+      "question": "Hello (variation 241)",
+      "answer": "Hi! How can I help you today?"
+    },
+    {
+      "question": "How are you? (variation 242)",
+      "answer": "I am doing well, thank you! How are you feeling today?"
+    },
+    {
+      "question": "What is your name? (variation 243)",
+      "answer": "I am an AI chatbot created to assist you with your queries."
+    },
+    {
+      "question": "तुम्हारा नाम क्या है? (variation 244)",
+      "answer": "मेरा नाम चैटबॉट है, मैं आपकी मदद करने के लिए यहाँ हूँ।"
+    },
+    {
+      "question": "What is Artificial Intelligence? (variation 245)",
+      "answer": "Artificial Intelligence (AI) is the simulation of human intelligence processes by machines, including learning, reasoning, and self-correction."
+    },
+    {
+      "question": "भारत का प्रधानमंत्री कौन है? (variation 246)",
+      "answer": "भारत के प्रधानमंत्री नरेंद्र मोदी हैं।"
+    },
+    {
+      "question": "Tell me a joke (variation 247)",
+      "answer": "Why don’t scientists trust atoms? Because they make up everything!"
+    },
+    {
+      "question": "What is Machine Learning? (variation 248)",
+      "answer": "Machine Learning is a branch of AI that allows systems to learn from data, improve from experience, and make predictions."
+    },
+    {
+      "question": "Python क्या है? (variation 249)",
+      "answer": "Python एक high-level programming language है, जिसका इस्तेमाल web development, AI, data science और automation में किया जाता है।"
+    },
+    {
+      "question": "Bye (variation 250)",
+      "answer": "Goodbye! Have a wonderful day ahead."
+    },
+    {
+      "question": "Hello (variation 251)",
+      "answer": "Hi! How can I help you today?"
+    },
+    {
+      "question": "How are you? (variation 252)",
+      "answer": "I am doing well, thank you! How are you feeling today?"
+    },
+    {
+      "question": "What is your name? (variation 253)",
+      "answer": "I am an AI chatbot created to assist you with your queries."
+    },
+    {
+      "question": "तुम्हारा नाम क्या है? (variation 254)",
+      "answer": "मेरा नाम चैटबॉट है, मैं आपकी मदद करने के लिए यहाँ हूँ।"
+    },
+    {
+      "question": "What is Artificial Intelligence? (variation 255)",
+      "answer": "Artificial Intelligence (AI) is the simulation of human intelligence processes by machines, including learning, reasoning, and self-correction."
+    },
+    {
+      "question": "भारत का प्रधानमंत्री कौन है? (variation 256)",
+      "answer": "भारत के प्रधानमंत्री नरेंद्र मोदी हैं।"
+    },
+    {
+      "question": "Tell me a joke (variation 257)",
+      "answer": "Why don’t scientists trust atoms? Because they make up everything!"
+    },
+    {
+      "question": "What is Machine Learning? (variation 258)",
+      "answer": "Machine Learning is a branch of AI that allows systems to learn from data, improve from experience, and make predictions."
+    },
+    {
+      "question": "Python क्या है? (variation 259)",
+      "answer": "Python एक high-level programming language है, जिसका इस्तेमाल web development, AI, data science और automation में किया जाता है।"
+    },
+    {
+      "question": "Bye (variation 260)",
+      "answer": "Goodbye! Have a wonderful day ahead."
+    },
+    {
+      "question": "Hello (variation 261)",
+      "answer": "Hi! How can I help you today?"
+    },
+    {
+      "question": "How are you? (variation 262)",
+      "answer": "I am doing well, thank you! How are you feeling today?"
+    },
+    {
+      "question": "What is your name? (variation 263)",
+      "answer": "I am an AI chatbot created to assist you with your queries."
+    },
+    {
+      "question": "तुम्हारा नाम क्या है? (variation 264)",
+      "answer": "मेरा नाम चैटबॉट है, मैं आपकी मदद करने के लिए यहाँ हूँ।"
+    },
+    {
+      "question": "What is Artificial Intelligence? (variation 265)",
+      "answer": "Artificial Intelligence (AI) is the simulation of human intelligence processes by machines, including learning, reasoning, and self-correction."
+    },
+    {
+      "question": "भारत का प्रधानमंत्री कौन है? (variation 266)",
+      "answer": "भारत के प्रधानमंत्री नरेंद्र मोदी हैं।"
+    },
+    {
+      "question": "Tell me a joke (variation 267)",
+      "answer": "Why don’t scientists trust atoms? Because they make up everything!"
+    },
+    {
+      "question": "What is Machine Learning? (variation 268)",
+      "answer": "Machine Learning is a branch of AI that allows systems to learn from data, improve from experience, and make predictions."
+    },
+    {
+      "question": "Python क्या है? (variation 269)",
+      "answer": "Python एक high-level programming language है, जिसका इस्तेमाल web development, AI, data science और automation में किया जाता है।"
+    },
+    {
+      "question": "Bye (variation 270)",
+      "answer": "Goodbye! Have a wonderful day ahead."
+    },
+    {
+      "question": "Hello (variation 271)",
+      "answer": "Hi! How can I help you today?"
+    },
+    {
+      "question": "How are you? (variation 272)",
+      "answer": "I am doing well, thank you! How are you feeling today?"
+    },
+    {
+      "question": "What is your name? (variation 273)",
+      "answer": "I am an AI chatbot created to assist you with your queries."
+    },
+    {
+      "question": "तुम्हारा नाम क्या है? (variation 274)",
+      "answer": "मेरा नाम चैटबॉट है, मैं आपकी मदद करने के लिए यहाँ हूँ।"
+    },
+    {
+      "question": "What is Artificial Intelligence? (variation 275)",
+      "answer": "Artificial Intelligence (AI) is the simulation of human intelligence processes by machines, including learning, reasoning, and self-correction."
+    },
+    {
+      "question": "भारत का प्रधानमंत्री कौन है? (variation 276)",
+      "answer": "भारत के प्रधानमंत्री नरेंद्र मोदी हैं।"
+    },
+    {
+      "question": "Tell me a joke (variation 277)",
+      "answer": "Why don’t scientists trust atoms? Because they make up everything!"
+    },
+    {
+      "question": "What is Machine Learning? (variation 278)",
+      "answer": "Machine Learning is a branch of AI that allows systems to learn from data, improve from experience, and make predictions."
+    },
+    {
+      "question": "Python क्या है? (variation 279)",
+      "answer": "Python एक high-level programming language है, जिसका इस्तेमाल web development, AI, data science और automation में किया जाता है।"
+    },
+    {
+      "question": "Bye (variation 280)",
+      "answer": "Goodbye! Have a wonderful day ahead."
+    },
+    {
+      "question": "Hello (variation 281)",
+      "answer": "Hi! How can I help you today?"
+    },
+    {
+      "question": "How are you? (variation 282)",
+      "answer": "I am doing well, thank you! How are you feeling today?"
+    },
+    {
+      "question": "What is your name? (variation 283)",
+      "answer": "I am an AI chatbot created to assist you with your queries."
+    },
+    {
+      "question": "तुम्हारा नाम क्या है? (variation 284)",
+      "answer": "मेरा नाम चैटबॉट है, मैं आपकी मदद करने के लिए यहाँ हूँ।"
+    },
+    {
+      "question": "What is Artificial Intelligence? (variation 285)",
+      "answer": "Artificial Intelligence (AI) is the simulation of human intelligence processes by machines, including learning, reasoning, and self-correction."
+    },
+    {
+      "question": "भारत का प्रधानमंत्री कौन है? (variation 286)",
+      "answer": "भारत के प्रधानमंत्री नरेंद्र मोदी हैं।"
+    },
+    {
+      "question": "Tell me a joke (variation 287)",
+      "answer": "Why don’t scientists trust atoms? Because they make up everything!"
+    },
+    {
+      "question": "What is Machine Learning? (variation 288)",
+      "answer": "Machine Learning is a branch of AI that allows systems to learn from data, improve from experience, and make predictions."
+    },
+    {
+      "question": "Python क्या है? (variation 289)",
+      "answer": "Python एक high-level programming language है, जिसका इस्तेमाल web development, AI, data science और automation में किया जाता है।"
+    },
+    {
+      "question": "Bye (variation 290)",
+      "answer": "Goodbye! Have a wonderful day ahead."
+    },
+    {
+      "question": "Hello (variation 291)",
+      "answer": "Hi! How can I help you today?"
+    },
+    {
+      "question": "How are you? (variation 292)",
+      "answer": "I am doing well, thank you! How are you feeling today?"
+    },
+    {
+      "question": "What is your name? (variation 293)",
+      "answer": "I am an AI chatbot created to assist you with your queries."
+    },
+    {
+      "question": "तुम्हारा नाम क्या है? (variation 294)",
+      "answer": "मेरा नाम चैटबॉट है, मैं आपकी मदद करने के लिए यहाँ हूँ।"
+    },
+    {
+      "question": "What is Artificial Intelligence? (variation 295)",
+      "answer": "Artificial Intelligence (AI) is the simulation of human intelligence processes by machines, including learning, reasoning, and self-correction."
+    },
+    {
+      "question": "भारत का प्रधानमंत्री कौन है? (variation 296)",
+      "answer": "भारत के प्रधानमंत्री नरेंद्र मोदी हैं।"
+    },
+    {
+      "question": "Tell me a joke (variation 297)",
+      "answer": "Why don’t scientists trust atoms? Because they make up everything!"
+    },
+    {
+      "question": "What is Machine Learning? (variation 298)",
+      "answer": "Machine Learning is a branch of AI that allows systems to learn from data, improve from experience, and make predictions."
+    },
+    {
+      "question": "Python क्या है? (variation 299)",
+      "answer": "Python एक high-level programming language है, जिसका इस्तेमाल web development, AI, data science और automation में किया जाता है।"
+    },
+    {
+      "question": "Bye (variation 300)",
+      "answer": "Goodbye! Have a wonderful day ahead."
+    },
+    {
+      "question": "Hello (variation 301)",
+      "answer": "Hi! How can I help you today?"
+    },
+    {
+      "question": "How are you? (variation 302)",
+      "answer": "I am doing well, thank you! How are you feeling today?"
+    },
+    {
+      "question": "What is your name? (variation 303)",
+      "answer": "I am an AI chatbot created to assist you with your queries."
+    },
+    {
+      "question": "तुम्हारा नाम क्या है? (variation 304)",
+      "answer": "मेरा नाम चैटबॉट है, मैं आपकी मदद करने के लिए यहाँ हूँ।"
+    },
+    {
+      "question": "What is Artificial Intelligence? (variation 305)",
+      "answer": "Artificial Intelligence (AI) is the simulation of human intelligence processes by machines, including learning, reasoning, and self-correction."
+    },
+    {
+      "question": "भारत का प्रधानमंत्री कौन है? (variation 306)",
+      "answer": "भारत के प्रधानमंत्री नरेंद्र मोदी हैं।"
+    },
+    {
+      "question": "Tell me a joke (variation 307)",
+      "answer": "Why don’t scientists trust atoms? Because they make up everything!"
+    },
+    {
+      "question": "What is Machine Learning? (variation 308)",
+      "answer": "Machine Learning is a branch of AI that allows systems to learn from data, improve from experience, and make predictions."
+    },
+    {
+      "question": "Python क्या है? (variation 309)",
+      "answer": "Python एक high-level programming language है, जिसका इस्तेमाल web development, AI, data science और automation में किया जाता है।"
+    },
+    {
+      "question": "Bye (variation 310)",
+      "answer": "Goodbye! Have a wonderful day ahead."
+    },
+    {
+      "question": "Hello (variation 311)",
+      "answer": "Hi! How can I help you today?"
+    },
+    {
+      "question": "How are you? (variation 312)",
+      "answer": "I am doing well, thank you! How are you feeling today?"
+    },
+    {
+      "question": "What is your name? (variation 313)",
+      "answer": "I am an AI chatbot created to assist you with your queries."
+    },
+    {
+      "question": "तुम्हारा नाम क्या है? (variation 314)",
+      "answer": "मेरा नाम चैटबॉट है, मैं आपकी मदद करने के लिए यहाँ हूँ।"
+    },
+    {
+      "question": "What is Artificial Intelligence? (variation 315)",
+      "answer": "Artificial Intelligence (AI) is the simulation of human intelligence processes by machines, including learning, reasoning, and self-correction."
+    },
+    {
+      "question": "भारत का प्रधानमंत्री कौन है? (variation 316)",
+      "answer": "भारत के प्रधानमंत्री नरेंद्र मोदी हैं।"
+    },
+    {
+      "question": "Tell me a joke (variation 317)",
+      "answer": "Why don’t scientists trust atoms? Because they make up everything!"
+    },
+    {
+      "question": "What is Machine Learning? (variation 318)",
+      "answer": "Machine Learning is a branch of AI that allows systems to learn from data, improve from experience, and make predictions."
+    },
+    {
+      "question": "Python क्या है? (variation 319)",
+      "answer": "Python एक high-level programming language है, जिसका इस्तेमाल web development, AI, data science और automation में किया जाता है।"
+    },
+    {
+      "question": "Bye (variation 320)",
+      "answer": "Goodbye! Have a wonderful day ahead."
+    },
+    {
+      "question": "Hello (variation 321)",
+      "answer": "Hi! How can I help you today?"
+    },
+    {
+      "question": "How are you? (variation 322)",
+      "answer": "I am doing well, thank you! How are you feeling today?"
+    },
+    {
+      "question": "What is your name? (variation 323)",
+      "answer": "I am an AI chatbot created to assist you with your queries."
+    },
+    {
+      "question": "तुम्हारा नाम क्या है? (variation 324)",
+      "answer": "मेरा नाम चैटबॉट है, मैं आपकी मदद करने के लिए यहाँ हूँ।"
+    },
+    {
+      "question": "What is Artificial Intelligence? (variation 325)",
+      "answer": "Artificial Intelligence (AI) is the simulation of human intelligence processes by machines, including learning, reasoning, and self-correction."
+    },
+    {
+      "question": "भारत का प्रधानमंत्री कौन है? (variation 326)",
+      "answer": "भारत के प्रधानमंत्री नरेंद्र मोदी हैं।"
+    },
+    {
+      "question": "Tell me a joke (variation 327)",
+      "answer": "Why don’t scientists trust atoms? Because they make up everything!"
+    },
+    {
+      "question": "What is Machine Learning? (variation 328)",
+      "answer": "Machine Learning is a branch of AI that allows systems to learn from data, improve from experience, and make predictions."
+    },
+    {
+      "question": "Python क्या है? (variation 329)",
+      "answer": "Python एक high-level programming language है, जिसका इस्तेमाल web development, AI, data science और automation में किया जाता है।"
+    },
+    {
+      "question": "Bye (variation 330)",
+      "answer": "Goodbye! Have a wonderful day ahead."
+    },
+    {
+      "question": "Hello (variation 331)",
+      "answer": "Hi! How can I help you today?"
+    },
+    {
+      "question": "How are you? (variation 332)",
+      "answer": "I am doing well, thank you! How are you feeling today?"
+    },
+    {
+      "question": "What is your name? (variation 333)",
+      "answer": "I am an AI chatbot created to assist you with your queries."
+    },
+    {
+      "question": "तुम्हारा नाम क्या है? (variation 334)",
+      "answer": "मेरा नाम चैटबॉट है, मैं आपकी मदद करने के लिए यहाँ हूँ।"
+    },
+    {
+      "question": "What is Artificial Intelligence? (variation 335)",
+      "answer": "Artificial Intelligence (AI) is the simulation of human intelligence processes by machines, including learning, reasoning, and self-correction."
+    },
+    {
+      "question": "भारत का प्रधानमंत्री कौन है? (variation 336)",
+      "answer": "भारत के प्रधानमंत्री नरेंद्र मोदी हैं।"
+    },
+    {
+      "question": "Tell me a joke (variation 337)",
+      "answer": "Why don’t scientists trust atoms? Because they make up everything!"
+    },
+    {
+      "question": "What is Machine Learning? (variation 338)",
+      "answer": "Machine Learning is a branch of AI that allows systems to learn from data, improve from experience, and make predictions."
+    },
+    {
+      "question": "Python क्या है? (variation 339)",
+      "answer": "Python एक high-level programming language है, जिसका इस्तेमाल web development, AI, data science और automation में किया जाता है।"
+    },
+    {
+      "question": "Bye (variation 340)",
+      "answer": "Goodbye! Have a wonderful day ahead."
+    },
+    {
+      "question": "Hello (variation 341)",
+      "answer": "Hi! How can I help you today?"
+    },
+    {
+      "question": "How are you? (variation 342)",
+      "answer": "I am doing well, thank you! How are you feeling today?"
+    },
+    {
+      "question": "What is your name? (variation 343)",
+      "answer": "I am an AI chatbot created to assist you with your queries."
+    },
+    {
+      "question": "तुम्हारा नाम क्या है? (variation 344)",
+      "answer": "मेरा नाम चैटबॉट है, मैं आपकी मदद करने के लिए यहाँ हूँ।"
+    },
+    {
+      "question": "What is Artificial Intelligence? (variation 345)",
+      "answer": "Artificial Intelligence (AI) is the simulation of human intelligence processes by machines, including learning, reasoning, and self-correction."
+    },
+    {
+      "question": "भारत का प्रधानमंत्री कौन है? (variation 346)",
+      "answer": "भारत के प्रधानमंत्री नरेंद्र मोदी हैं।"
+    },
+    {
+      "question": "Tell me a joke (variation 347)",
+      "answer": "Why don’t scientists trust atoms? Because they make up everything!"
+    },
+    {
+      "question": "What is Machine Learning? (variation 348)",
+      "answer": "Machine Learning is a branch of AI that allows systems to learn from data, improve from experience, and make predictions."
+    },
+    {
+      "question": "Python क्या है? (variation 349)",
+      "answer": "Python एक high-level programming language है, जिसका इस्तेमाल web development, AI, data science और automation में किया जाता है।"
+    },
+    {
+      "question": "Bye (variation 350)",
+      "answer": "Goodbye! Have a wonderful day ahead."
+    },
+    {
+      "question": "Hello (variation 351)",
+      "answer": "Hi! How can I help you today?"
+    },
+    {
+      "question": "How are you? (variation 352)",
+      "answer": "I am doing well, thank you! How are you feeling today?"
+    },
+    {
+      "question": "What is your name? (variation 353)",
+      "answer": "I am an AI chatbot created to assist you with your queries."
+    },
+    {
+      "question": "तुम्हारा नाम क्या है? (variation 354)",
+      "answer": "मेरा नाम चैटबॉट है, मैं आपकी मदद करने के लिए यहाँ हूँ।"
+    },
+    {
+      "question": "What is Artificial Intelligence? (variation 355)",
+      "answer": "Artificial Intelligence (AI) is the simulation of human intelligence processes by machines, including learning, reasoning, and self-correction."
+    },
+    {
+      "question": "भारत का प्रधानमंत्री कौन है? (variation 356)",
+      "answer": "भारत के प्रधानमंत्री नरेंद्र मोदी हैं।"
+    },
+    {
+      "question": "Tell me a joke (variation 357)",
+      "answer": "Why don’t scientists trust atoms? Because they make up everything!"
+    },
+    {
+      "question": "What is Machine Learning? (variation 358)",
+      "answer": "Machine Learning is a branch of AI that allows systems to learn from data, improve from experience, and make predictions."
+    },
+    {
+      "question": "Python क्या है? (variation 359)",
+      "answer": "Python एक high-level programming language है, जिसका इस्तेमाल web development, AI, data science और automation में किया जाता है।"
+    },
+    {
+      "question": "Bye (variation 360)",
+      "answer": "Goodbye! Have a wonderful day ahead."
+    },
+    {
+      "question": "Hello (variation 361)",
+      "answer": "Hi! How can I help you today?"
+    },
+    {
+      "question": "How are you? (variation 362)",
+      "answer": "I am doing well, thank you! How are you feeling today?"
+    },
+    {
+      "question": "What is your name? (variation 363)",
+      "answer": "I am an AI chatbot created to assist you with your queries."
+    },
+    {
+      "question": "तुम्हारा नाम क्या है? (variation 364)",
+      "answer": "मेरा नाम चैटबॉट है, मैं आपकी मदद करने के लिए यहाँ हूँ।"
+    },
+    {
+      "question": "What is Artificial Intelligence? (variation 365)",
+      "answer": "Artificial Intelligence (AI) is the simulation of human intelligence processes by machines, including learning, reasoning, and self-correction."
+    },
+    {
+      "question": "भारत का प्रधानमंत्री कौन है? (variation 366)",
+      "answer": "भारत के प्रधानमंत्री नरेंद्र मोदी हैं।"
+    },
+    {
+      "question": "Tell me a joke (variation 367)",
+      "answer": "Why don’t scientists trust atoms? Because they make up everything!"
+    },
+    {
+      "question": "What is Machine Learning? (variation 368)",
+      "answer": "Machine Learning is a branch of AI that allows systems to learn from data, improve from experience, and make predictions."
+    },
+    {
+      "question": "Python क्या है? (variation 369)",
+      "answer": "Python एक high-level programming language है, जिसका इस्तेमाल web development, AI, data science और automation में किया जाता है।"
+    },
+    {
+      "question": "Bye (variation 370)",
+      "answer": "Goodbye! Have a wonderful day ahead."
+    },
+    {
+      "question": "Hello (variation 371)",
+      "answer": "Hi! How can I help you today?"
+    },
+    {
+      "question": "How are you? (variation 372)",
+      "answer": "I am doing well, thank you! How are you feeling today?"
+    },
+    {
+      "question": "What is your name? (variation 373)",
+      "answer": "I am an AI chatbot created to assist you with your queries."
+    },
+    {
+      "question": "तुम्हारा नाम क्या है? (variation 374)",
+      "answer": "मेरा नाम चैटबॉट है, मैं आपकी मदद करने के लिए यहाँ हूँ।"
+    },
+    {
+      "question": "What is Artificial Intelligence? (variation 375)",
+      "answer": "Artificial Intelligence (AI) is the simulation of human intelligence processes by machines, including learning, reasoning, and self-correction."
+    },
+    {
+      "question": "भारत का प्रधानमंत्री कौन है? (variation 376)",
+      "answer": "भारत के प्रधानमंत्री नरेंद्र मोदी हैं।"
+    },
+    {
+      "question": "Tell me a joke (variation 377)",
+      "answer": "Why don’t scientists trust atoms? Because they make up everything!"
+    },
+    {
+      "question": "What is Machine Learning? (variation 378)",
+      "answer": "Machine Learning is a branch of AI that allows systems to learn from data, improve from experience, and make predictions."
+    },
+    {
+      "question": "Python क्या है? (variation 379)",
+      "answer": "Python एक high-level programming language है, जिसका इस्तेमाल web development, AI, data science और automation में किया जाता है।"
+    },
+    {
+      "question": "Bye (variation 380)",
+      "answer": "Goodbye! Have a wonderful day ahead."
+    },
+    {
+      "question": "Hello (variation 381)",
+      "answer": "Hi! How can I help you today?"
+    },
+    {
+      "question": "How are you? (variation 382)",
+      "answer": "I am doing well, thank you! How are you feeling today?"
+    },
+    {
+      "question": "What is your name? (variation 383)",
+      "answer": "I am an AI chatbot created to assist you with your queries."
+    },
+    {
+      "question": "तुम्हारा नाम क्या है? (variation 384)",
+      "answer": "मेरा नाम चैटबॉट है, मैं आपकी मदद करने के लिए यहाँ हूँ।"
+    },
+    {
+      "question": "What is Artificial Intelligence? (variation 385)",
+      "answer": "Artificial Intelligence (AI) is the simulation of human intelligence processes by machines, including learning, reasoning, and self-correction."
+    },
+    {
+      "question": "भारत का प्रधानमंत्री कौन है? (variation 386)",
+      "answer": "भारत के प्रधानमंत्री नरेंद्र मोदी हैं।"
+    },
+    {
+      "question": "Tell me a joke (variation 387)",
+      "answer": "Why don’t scientists trust atoms? Because they make up everything!"
+    },
+    {
+      "question": "What is Machine Learning? (variation 388)",
+      "answer": "Machine Learning is a branch of AI that allows systems to learn from data, improve from experience, and make predictions."
+    },
+    {
+      "question": "Python क्या है? (variation 389)",
+      "answer": "Python एक high-level programming language है, जिसका इस्तेमाल web development, AI, data science और automation में किया जाता है।"
+    },
+    {
+      "question": "Bye (variation 390)",
+      "answer": "Goodbye! Have a wonderful day ahead."
+    },
+    {
+      "question": "Hello (variation 391)",
+      "answer": "Hi! How can I help you today?"
+    },
+    {
+      "question": "How are you? (variation 392)",
+      "answer": "I am doing well, thank you! How are you feeling today?"
+    },
+    {
+      "question": "What is your name? (variation 393)",
+      "answer": "I am an AI chatbot created to assist you with your queries."
+    },
+    {
+      "question": "तुम्हारा नाम क्या है? (variation 394)",
+      "answer": "मेरा नाम चैटबॉट है, मैं आपकी मदद करने के लिए यहाँ हूँ।"
+    },
+    {
+      "question": "What is Artificial Intelligence? (variation 395)",
+      "answer": "Artificial Intelligence (AI) is the simulation of human intelligence processes by machines, including learning, reasoning, and self-correction."
+    },
+    {
+      "question": "भारत का प्रधानमंत्री कौन है? (variation 396)",
+      "answer": "भारत के प्रधानमंत्री नरेंद्र मोदी हैं।"
+    },
+    {
+      "question": "Tell me a joke (variation 397)",
+      "answer": "Why don’t scientists trust atoms? Because they make up everything!"
+    },
+    {
+      "question": "What is Machine Learning? (variation 398)",
+      "answer": "Machine Learning is a branch of AI that allows systems to learn from data, improve from experience, and make predictions."
+    },
+    {
+      "question": "Python क्या है? (variation 399)",
+      "answer": "Python एक high-level programming language है, जिसका इस्तेमाल web development, AI, data science और automation में किया जाता है।"
+    },
+    {
+      "question": "Bye (variation 400)",
+      "answer": "Goodbye! Have a wonderful day ahead."
+    },
+    {
+      "question": "Hello (variation 401)",
+      "answer": "Hi! How can I help you today?"
+    },
+    {
+      "question": "How are you? (variation 402)",
+      "answer": "I am doing well, thank you! How are you feeling today?"
+    },
+    {
+      "question": "What is your name? (variation 403)",
+      "answer": "I am an AI chatbot created to assist you with your queries."
+    },
+    {
+      "question": "तुम्हारा नाम क्या है? (variation 404)",
+      "answer": "मेरा नाम चैटबॉट है, मैं आपकी मदद करने के लिए यहाँ हूँ।"
+    },
+    {
+      "question": "What is Artificial Intelligence? (variation 405)",
+      "answer": "Artificial Intelligence (AI) is the simulation of human intelligence processes by machines, including learning, reasoning, and self-correction."
+    },
+    {
+      "question": "भारत का प्रधानमंत्री कौन है? (variation 406)",
+      "answer": "भारत के प्रधानमंत्री नरेंद्र मोदी हैं।"
+    },
+    {
+      "question": "Tell me a joke (variation 407)",
+      "answer": "Why don’t scientists trust atoms? Because they make up everything!"
+    },
+    {
+      "question": "What is Machine Learning? (variation 408)",
+      "answer": "Machine Learning is a branch of AI that allows systems to learn from data, improve from experience, and make predictions."
+    },
+    {
+      "question": "Python क्या है? (variation 409)",
+      "answer": "Python एक high-level programming language है, जिसका इस्तेमाल web development, AI, data science और automation में किया जाता है।"
+    },
+    {
+      "question": "Bye (variation 410)",
+      "answer": "Goodbye! Have a wonderful day ahead."
+    },
+    {
+      "question": "Hello (variation 411)",
+      "answer": "Hi! How can I help you today?"
+    },
+    {
+      "question": "How are you? (variation 412)",
+      "answer": "I am doing well, thank you! How are you feeling today?"
+    },
+    {
+      "question": "What is your name? (variation 413)",
+      "answer": "I am an AI chatbot created to assist you with your queries."
+    },
+    {
+      "question": "तुम्हारा नाम क्या है? (variation 414)",
+      "answer": "मेरा नाम चैटबॉट है, मैं आपकी मदद करने के लिए यहाँ हूँ।"
+    },
+    {
+      "question": "What is Artificial Intelligence? (variation 415)",
+      "answer": "Artificial Intelligence (AI) is the simulation of human intelligence processes by machines, including learning, reasoning, and self-correction."
+    },
+    {
+      "question": "भारत का प्रधानमंत्री कौन है? (variation 416)",
+      "answer": "भारत के प्रधानमंत्री नरेंद्र मोदी हैं।"
+    },
+    {
+      "question": "Tell me a joke (variation 417)",
+      "answer": "Why don’t scientists trust atoms? Because they make up everything!"
+    },
+    {
+      "question": "What is Machine Learning? (variation 418)",
+      "answer": "Machine Learning is a branch of AI that allows systems to learn from data, improve from experience, and make predictions."
+    },
+    {
+      "question": "Python क्या है? (variation 419)",
+      "answer": "Python एक high-level programming language है, जिसका इस्तेमाल web development, AI, data science और automation में किया जाता है।"
+    },
+    {
+      "question": "Bye (variation 420)",
+      "answer": "Goodbye! Have a wonderful day ahead."
+    },
+    {
+      "question": "Hello (variation 421)",
+      "answer": "Hi! How can I help you today?"
+    },
+    {
+      "question": "How are you? (variation 422)",
+      "answer": "I am doing well, thank you! How are you feeling today?"
+    },
+    {
+      "question": "What is your name? (variation 423)",
+      "answer": "I am an AI chatbot created to assist you with your queries."
+    },
+    {
+      "question": "तुम्हारा नाम क्या है? (variation 424)",
+      "answer": "मेरा नाम चैटबॉट है, मैं आपकी मदद करने के लिए यहाँ हूँ।"
+    },
+    {
+      "question": "What is Artificial Intelligence? (variation 425)",
+      "answer": "Artificial Intelligence (AI) is the simulation of human intelligence processes by machines, including learning, reasoning, and self-correction."
+    },
+    {
+      "question": "भारत का प्रधानमंत्री कौन है? (variation 426)",
+      "answer": "भारत के प्रधानमंत्री नरेंद्र मोदी हैं।"
+    },
+    {
+      "question": "Tell me a joke (variation 427)",
+      "answer": "Why don’t scientists trust atoms? Because they make up everything!"
+    },
+    {
+      "question": "What is Machine Learning? (variation 428)",
+      "answer": "Machine Learning is a branch of AI that allows systems to learn from data, improve from experience, and make predictions."
+    },
+    {
+      "question": "Python क्या है? (variation 429)",
+      "answer": "Python एक high-level programming language है, जिसका इस्तेमाल web development, AI, data science और automation में किया जाता है।"
+    },
+    {
+      "question": "Bye (variation 430)",
+      "answer": "Goodbye! Have a wonderful day ahead."
+    },
+    {
+      "question": "Hello (variation 431)",
+      "answer": "Hi! How can I help you today?"
+    },
+    {
+      "question": "How are you? (variation 432)",
+      "answer": "I am doing well, thank you! How are you feeling today?"
+    },
+    {
+      "question": "What is your name? (variation 433)",
+      "answer": "I am an AI chatbot created to assist you with your queries."
+    },
+    {
+      "question": "तुम्हारा नाम क्या है? (variation 434)",
+      "answer": "मेरा नाम चैटबॉट है, मैं आपकी मदद करने के लिए यहाँ हूँ।"
+    },
+    {
+      "question": "What is Artificial Intelligence? (variation 435)",
+      "answer": "Artificial Intelligence (AI) is the simulation of human intelligence processes by machines, including learning, reasoning, and self-correction."
+    },
+    {
+      "question": "भारत का प्रधानमंत्री कौन है? (variation 436)",
+      "answer": "भारत के प्रधानमंत्री नरेंद्र मोदी हैं।"
+    },
+    {
+      "question": "Tell me a joke (variation 437)",
+      "answer": "Why don’t scientists trust atoms? Because they make up everything!"
+    },
+    {
+      "question": "What is Machine Learning? (variation 438)",
+      "answer": "Machine Learning is a branch of AI that allows systems to learn from data, improve from experience, and make predictions."
+    },
+    {
+      "question": "Python क्या है? (variation 439)",
+      "answer": "Python एक high-level programming language है, जिसका इस्तेमाल web development, AI, data science और automation में किया जाता है।"
+    },
+    {
+      "question": "Bye (variation 440)",
+      "answer": "Goodbye! Have a wonderful day ahead."
+    },
+    {
+      "question": "Hello (variation 441)",
+      "answer": "Hi! How can I help you today?"
+    },
+    {
+      "question": "How are you? (variation 442)",
+      "answer": "I am doing well, thank you! How are you feeling today?"
+    },
+    {
+      "question": "What is your name? (variation 443)",
+      "answer": "I am an AI chatbot created to assist you with your queries."
+    },
+    {
+      "question": "तुम्हारा नाम क्या है? (variation 444)",
+      "answer": "मेरा नाम चैटबॉट है, मैं आपकी मदद करने के लिए यहाँ हूँ।"
+    },
+    {
+      "question": "What is Artificial Intelligence? (variation 445)",
+      "answer": "Artificial Intelligence (AI) is the simulation of human intelligence processes by machines, including learning, reasoning, and self-correction."
+    },
+    {
+      "question": "भारत का प्रधानमंत्री कौन है? (variation 446)",
+      "answer": "भारत के प्रधानमंत्री नरेंद्र मोदी हैं।"
+    },
+    {
+      "question": "Tell me a joke (variation 447)",
+      "answer": "Why don’t scientists trust atoms? Because they make up everything!"
+    },
+    {
+      "question": "What is Machine Learning? (variation 448)",
+      "answer": "Machine Learning is a branch of AI that allows systems to learn from data, improve from experience, and make predictions."
+    },
+    {
+      "question": "Python क्या है? (variation 449)",
+      "answer": "Python एक high-level programming language है, जिसका इस्तेमाल web development, AI, data science और automation में किया जाता है।"
+    },
+    {
+      "question": "Bye (variation 450)",
+      "answer": "Goodbye! Have a wonderful day ahead."
+    },
+    {
+      "question": "Hello (variation 451)",
+      "answer": "Hi! How can I help you today?"
+    },
+    {
+      "question": "How are you? (variation 452)",
+      "answer": "I am doing well, thank you! How are you feeling today?"
+    },
+    {
+      "question": "What is your name? (variation 453)",
+      "answer": "I am an AI chatbot created to assist you with your queries."
+    },
+    {
+      "question": "तुम्हारा नाम क्या है? (variation 454)",
+      "answer": "मेरा नाम चैटबॉट है, मैं आपकी मदद करने के लिए यहाँ हूँ।"
+    },
+    {
+      "question": "What is Artificial Intelligence? (variation 455)",
+      "answer": "Artificial Intelligence (AI) is the simulation of human intelligence processes by machines, including learning, reasoning, and self-correction."
+    },
+    {
+      "question": "भारत का प्रधानमंत्री कौन है? (variation 456)",
+      "answer": "भारत के प्रधानमंत्री नरेंद्र मोदी हैं।"
+    },
+    {
+      "question": "Tell me a joke (variation 457)",
+      "answer": "Why don’t scientists trust atoms? Because they make up everything!"
+    },
+    {
+      "question": "What is Machine Learning? (variation 458)",
+      "answer": "Machine Learning is a branch of AI that allows systems to learn from data, improve from experience, and make predictions."
+    },
+    {
+      "question": "Python क्या है? (variation 459)",
+      "answer": "Python एक high-level programming language है, जिसका इस्तेमाल web development, AI, data science और automation में किया जाता है।"
+    },
+    {
+      "question": "Bye (variation 460)",
+      "answer": "Goodbye! Have a wonderful day ahead."
+    },
+    {
+      "question": "Hello (variation 461)",
+      "answer": "Hi! How can I help you today?"
+    },
+    {
+      "question": "How are you? (variation 462)",
+      "answer": "I am doing well, thank you! How are you feeling today?"
+    },
+    {
+      "question": "What is your name? (variation 463)",
+      "answer": "I am an AI chatbot created to assist you with your queries."
+    },
+    {
+      "question": "तुम्हारा नाम क्या है? (variation 464)",
+      "answer": "मेरा नाम चैटबॉट है, मैं आपकी मदद करने के लिए यहाँ हूँ।"
+    },
+    {
+      "question": "What is Artificial Intelligence? (variation 465)",
+      "answer": "Artificial Intelligence (AI) is the simulation of human intelligence processes by machines, including learning, reasoning, and self-correction."
+    },
+    {
+      "question": "भारत का प्रधानमंत्री कौन है? (variation 466)",
+      "answer": "भारत के प्रधानमंत्री नरेंद्र मोदी हैं।"
+    },
+    {
+      "question": "Tell me a joke (variation 467)",
+      "answer": "Why don’t scientists trust atoms? Because they make up everything!"
+    },
+    {
+      "question": "What is Machine Learning? (variation 468)",
+      "answer": "Machine Learning is a branch of AI that allows systems to learn from data, improve from experience, and make predictions."
+    },
+    {
+      "question": "Python क्या है? (variation 469)",
+      "answer": "Python एक high-level programming language है, जिसका इस्तेमाल web development, AI, data science और automation में किया जाता है।"
+    },
+    {
+      "question": "Bye (variation 470)",
+      "answer": "Goodbye! Have a wonderful day ahead."
+    },
+    {
+      "question": "Hello (variation 471)",
+      "answer": "Hi! How can I help you today?"
+    },
+    {
+      "question": "How are you? (variation 472)",
+      "answer": "I am doing well, thank you! How are you feeling today?"
+    },
+    {
+      "question": "What is your name? (variation 473)",
+      "answer": "I am an AI chatbot created to assist you with your queries."
+    },
+    {
+      "question": "तुम्हारा नाम क्या है? (variation 474)",
+      "answer": "मेरा नाम चैटबॉट है, मैं आपकी मदद करने के लिए यहाँ हूँ।"
+    },
+    {
+      "question": "What is Artificial Intelligence? (variation 475)",
+      "answer": "Artificial Intelligence (AI) is the simulation of human intelligence processes by machines, including learning, reasoning, and self-correction."
+    },
+    {
+      "question": "भारत का प्रधानमंत्री कौन है? (variation 476)",
+      "answer": "भारत के प्रधानमंत्री नरेंद्र मोदी हैं।"
+    },
+    {
+      "question": "Tell me a joke (variation 477)",
+      "answer": "Why don’t scientists trust atoms? Because they make up everything!"
+    },
+    {
+      "question": "What is Machine Learning? (variation 478)",
+      "answer": "Machine Learning is a branch of AI that allows systems to learn from data, improve from experience, and make predictions."
+    },
+    {
+      "question": "Python क्या है? (variation 479)",
+      "answer": "Python एक high-level programming language है, जिसका इस्तेमाल web development, AI, data science और automation में किया जाता है।"
+    },
+    {
+      "question": "Bye (variation 480)",
+      "answer": "Goodbye! Have a wonderful day ahead."
+    },
+    {
+      "question": "Hello (variation 481)",
+      "answer": "Hi! How can I help you today?"
+    },
+    {
+      "question": "How are you? (variation 482)",
+      "answer": "I am doing well, thank you! How are you feeling today?"
+    },
+    {
+      "question": "What is your name? (variation 483)",
+      "answer": "I am an AI chatbot created to assist you with your queries."
+    },
+    {
+      "question": "तुम्हारा नाम क्या है? (variation 484)",
+      "answer": "मेरा नाम चैटबॉट है, मैं आपकी मदद करने के लिए यहाँ हूँ।"
+    },
+    {
+      "question": "What is Artificial Intelligence? (variation 485)",
+      "answer": "Artificial Intelligence (AI) is the simulation of human intelligence processes by machines, including learning, reasoning, and self-correction."
+    },
+    {
+      "question": "भारत का प्रधानमंत्री कौन है? (variation 486)",
+      "answer": "भारत के प्रधानमंत्री नरेंद्र मोदी हैं।"
+    },
+    {
+      "question": "Tell me a joke (variation 487)",
+      "answer": "Why don’t scientists trust atoms? Because they make up everything!"
+    },
+    {
+      "question": "What is Machine Learning? (variation 488)",
+      "answer": "Machine Learning is a branch of AI that allows systems to learn from data, improve from experience, and make predictions."
+    },
+    {
+      "question": "Python क्या है? (variation 489)",
+      "answer": "Python एक high-level programming language है, जिसका इस्तेमाल web development, AI, data science और automation में किया जाता है।"
+    },
+    {
+      "question": "Bye (variation 490)",
+      "answer": "Goodbye! Have a wonderful day ahead."
+    },
+    {
+      "question": "Hello (variation 491)",
+      "answer": "Hi! How can I help you today?"
+    },
+    {
+      "question": "How are you? (variation 492)",
+      "answer": "I am doing well, thank you! How are you feeling today?"
+    },
+    {
+      "question": "What is your name? (variation 493)",
+      "answer": "I am an AI chatbot created to assist you with your queries."
+    },
+    {
+      "question": "तुम्हारा नाम क्या है? (variation 494)",
+      "answer": "मेरा नाम चैटबॉट है, मैं आपकी मदद करने के लिए यहाँ हूँ।"
+    },
+    {
+      "question": "What is Artificial Intelligence? (variation 495)",
+      "answer": "Artificial Intelligence (AI) is the simulation of human intelligence processes by machines, including learning, reasoning, and self-correction."
+    },
+    {
+      "question": "भारत का प्रधानमंत्री कौन है? (variation 496)",
+      "answer": "भारत के प्रधानमंत्री नरेंद्र मोदी हैं।"
+    },
+    {
+      "question": "Tell me a joke (variation 497)",
+      "answer": "Why don’t scientists trust atoms? Because they make up everything!"
+    },
+    {
+      "question": "What is Machine Learning? (variation 498)",
+      "answer": "Machine Learning is a branch of AI that allows systems to learn from data, improve from experience, and make predictions."
+    },
+    {
+      "question": "Python क्या है? (variation 499)",
+      "answer": "Python एक high-level programming language है, जिसका इस्तेमाल web development, AI, data science और automation में किया जाता है।"
+    },
+    {
+      "question": "Bye (variation 500)",
+      "answer": "Goodbye! Have a wonderful day ahead."
+    },
+    {
+      "question": "Hello (variation 501)",
+      "answer": "Hi! How can I help you today?"
+    },
+    {
+      "question": "How are you? (variation 502)",
+      "answer": "I am doing well, thank you! How are you feeling today?"
+    },
+    {
+      "question": "What is your name? (variation 503)",
+      "answer": "I am an AI chatbot created to assist you with your queries."
+    },
+    {
+      "question": "तुम्हारा नाम क्या है? (variation 504)",
+      "answer": "मेरा नाम चैटबॉट है, मैं आपकी मदद करने के लिए यहाँ हूँ।"
+    },
+    {
+      "question": "What is Artificial Intelligence? (variation 505)",
+      "answer": "Artificial Intelligence (AI) is the simulation of human intelligence processes by machines, including learning, reasoning, and self-correction."
+    },
+    {
+      "question": "भारत का प्रधानमंत्री कौन है? (variation 506)",
+      "answer": "भारत के प्रधानमंत्री नरेंद्र मोदी हैं।"
+    },
+    {
+      "question": "Tell me a joke (variation 507)",
+      "answer": "Why don’t scientists trust atoms? Because they make up everything!"
+    },
+    {
+      "question": "What is Machine Learning? (variation 508)",
+      "answer": "Machine Learning is a branch of AI that allows systems to learn from data, improve from experience, and make predictions."
+    },
+    {
+      "question": "Python क्या है? (variation 509)",
+      "answer": "Python एक high-level programming language है, जिसका इस्तेमाल web development, AI, data science और automation में किया जाता है।"
+    },
+    {
+      "question": "Bye (variation 510)",
+      "answer": "Goodbye! Have a wonderful day ahead."
+    },
+    {
+      "question": "Hello (variation 511)",
+      "answer": "Hi! How can I help you today?"
+    },
+    {
+      "question": "How are you? (variation 512)",
+      "answer": "I am doing well, thank you! How are you feeling today?"
+    },
+    {
+      "question": "What is your name? (variation 513)",
+      "answer": "I am an AI chatbot created to assist you with your queries."
+    },
+    {
+      "question": "तुम्हारा नाम क्या है? (variation 514)",
+      "answer": "मेरा नाम चैटबॉट है, मैं आपकी मदद करने के लिए यहाँ हूँ।"
+    },
+    {
+      "question": "What is Artificial Intelligence? (variation 515)",
+      "answer": "Artificial Intelligence (AI) is the simulation of human intelligence processes by machines, including learning, reasoning, and self-correction."
+    },
+    {
+      "question": "भारत का प्रधानमंत्री कौन है? (variation 516)",
+      "answer": "भारत के प्रधानमंत्री नरेंद्र मोदी हैं।"
+    },
+    {
+      "question": "Tell me a joke (variation 517)",
+      "answer": "Why don’t scientists trust atoms? Because they make up everything!"
+    },
+    {
+      "question": "What is Machine Learning? (variation 518)",
+      "answer": "Machine Learning is a branch of AI that allows systems to learn from data, improve from experience, and make predictions."
+    },
+    {
+      "question": "Python क्या है? (variation 519)",
+      "answer": "Python एक high-level programming language है, जिसका इस्तेमाल web development, AI, data science और automation में किया जाता है।"
+    },
+    {
+      "question": "Bye (variation 520)",
+      "answer": "Goodbye! Have a wonderful day ahead."
+    },
+    {
+      "question": "Hello (variation 521)",
+      "answer": "Hi! How can I help you today?"
+    },
+    {
+      "question": "How are you? (variation 522)",
+      "answer": "I am doing well, thank you! How are you feeling today?"
+    },
+    {
+      "question": "What is your name? (variation 523)",
+      "answer": "I am an AI chatbot created to assist you with your queries."
+    },
+    {
+      "question": "तुम्हारा नाम क्या है? (variation 524)",
+      "answer": "मेरा नाम चैटबॉट है, मैं आपकी मदद करने के लिए यहाँ हूँ।"
+    },
+    {
+      "question": "What is Artificial Intelligence? (variation 525)",
+      "answer": "Artificial Intelligence (AI) is the simulation of human intelligence processes by machines, including learning, reasoning, and self-correction."
+    },
+    {
+      "question": "भारत का प्रधानमंत्री कौन है? (variation 526)",
+      "answer": "भारत के प्रधानमंत्री नरेंद्र मोदी हैं।"
+    },
+    {
+      "question": "Tell me a joke (variation 527)",
+      "answer": "Why don’t scientists trust atoms? Because they make up everything!"
+    },
+    {
+      "question": "What is Machine Learning? (variation 528)",
+      "answer": "Machine Learning is a branch of AI that allows systems to learn from data, improve from experience, and make predictions."
+    },
+    {
+      "question": "Python क्या है? (variation 529)",
+      "answer": "Python एक high-level programming language है, जिसका इस्तेमाल web development, AI, data science और automation में किया जाता है।"
+    },
+    {
+      "question": "Bye (variation 530)",
+      "answer": "Goodbye! Have a wonderful day ahead."
+    },
+    {
+      "question": "Hello (variation 531)",
+      "answer": "Hi! How can I help you today?"
+    },
+    {
+      "question": "How are you? (variation 532)",
+      "answer": "I am doing well, thank you! How are you feeling today?"
+    },
+    {
+      "question": "What is your name? (variation 533)",
+      "answer": "I am an AI chatbot created to assist you with your queries."
+    },
+    {
+      "question": "तुम्हारा नाम क्या है? (variation 534)",
+      "answer": "मेरा नाम चैटबॉट है, मैं आपकी मदद करने के लिए यहाँ हूँ।"
+    },
+    {
+      "question": "What is Artificial Intelligence? (variation 535)",
+      "answer": "Artificial Intelligence (AI) is the simulation of human intelligence processes by machines, including learning, reasoning, and self-correction."
+    },
+    {
+      "question": "भारत का प्रधानमंत्री कौन है? (variation 536)",
+      "answer": "भारत के प्रधानमंत्री नरेंद्र मोदी हैं।"
+    },
+    {
+      "question": "Tell me a joke (variation 537)",
+      "answer": "Why don’t scientists trust atoms? Because they make up everything!"
+    },
+    {
+      "question": "What is Machine Learning? (variation 538)",
+      "answer": "Machine Learning is a branch of AI that allows systems to learn from data, improve from experience, and make predictions."
+    },
+    {
+      "question": "Python क्या है? (variation 539)",
+      "answer": "Python एक high-level programming language है, जिसका इस्तेमाल web development, AI, data science और automation में किया जाता है।"
+    },
+    {
+      "question": "Bye (variation 540)",
+      "answer": "Goodbye! Have a wonderful day ahead."
+    },
+    {
+      "question": "Hello (variation 541)",
+      "answer": "Hi! How can I help you today?"
+    },
+    {
+      "question": "How are you? (variation 542)",
+      "answer": "I am doing well, thank you! How are you feeling today?"
+    },
+    {
+      "question": "What is your name? (variation 543)",
+      "answer": "I am an AI chatbot created to assist you with your queries."
+    },
+    {
+      "question": "तुम्हारा नाम क्या है? (variation 544)",
+      "answer": "मेरा नाम चैटबॉट है, मैं आपकी मदद करने के लिए यहाँ हूँ।"
+    },
+    {
+      "question": "What is Artificial Intelligence? (variation 545)",
+      "answer": "Artificial Intelligence (AI) is the simulation of human intelligence processes by machines, including learning, reasoning, and self-correction."
+    },
+    {
+      "question": "भारत का प्रधानमंत्री कौन है? (variation 546)",
+      "answer": "भारत के प्रधानमंत्री नरेंद्र मोदी हैं।"
+    },
+    {
+      "question": "Tell me a joke (variation 547)",
+      "answer": "Why don’t scientists trust atoms? Because they make up everything!"
+    },
+    {
+      "question": "What is Machine Learning? (variation 548)",
+      "answer": "Machine Learning is a branch of AI that allows systems to learn from data, improve from experience, and make predictions."
+    },
+    {
+      "question": "Python क्या है? (variation 549)",
+      "answer": "Python एक high-level programming language है, जिसका इस्तेमाल web development, AI, data science और automation में किया जाता है।"
+    },
+    {
+      "question": "Bye (variation 550)",
+      "answer": "Goodbye! Have a wonderful day ahead."
+    },
+    {
+      "question": "Hello (variation 551)",
+      "answer": "Hi! How can I help you today?"
+    },
+    {
+      "question": "How are you? (variation 552)",
+      "answer": "I am doing well, thank you! How are you feeling today?"
+    },
+    {
+      "question": "What is your name? (variation 553)",
+      "answer": "I am an AI chatbot created to assist you with your queries."
+    },
+    {
+      "question": "तुम्हारा नाम क्या है? (variation 554)",
+      "answer": "मेरा नाम चैटबॉट है, मैं आपकी मदद करने के लिए यहाँ हूँ।"
+    },
+    {
+      "question": "What is Artificial Intelligence? (variation 555)",
+      "answer": "Artificial Intelligence (AI) is the simulation of human intelligence processes by machines, including learning, reasoning, and self-correction."
+    },
+    {
+      "question": "भारत का प्रधानमंत्री कौन है? (variation 556)",
+      "answer": "भारत के प्रधानमंत्री नरेंद्र मोदी हैं।"
+    },
+    {
+      "question": "Tell me a joke (variation 557)",
+      "answer": "Why don’t scientists trust atoms? Because they make up everything!"
+    },
+    {
+      "question": "What is Machine Learning? (variation 558)",
+      "answer": "Machine Learning is a branch of AI that allows systems to learn from data, improve from experience, and make predictions."
+    },
+    {
+      "question": "Python क्या है? (variation 559)",
+      "answer": "Python एक high-level programming language है, जिसका इस्तेमाल web development, AI, data science और automation में किया जाता है।"
+    },
+    {
+      "question": "Bye (variation 560)",
+      "answer": "Goodbye! Have a wonderful day ahead."
+    },
+    {
+      "question": "Hello (variation 561)",
+      "answer": "Hi! How can I help you today?"
+    },
+    {
+      "question": "How are you? (variation 562)",
+      "answer": "I am doing well, thank you! How are you feeling today?"
+    },
+    {
+      "question": "What is your name? (variation 563)",
+      "answer": "I am an AI chatbot created to assist you with your queries."
+    },
+    {
+      "question": "तुम्हारा नाम क्या है? (variation 564)",
+      "answer": "मेरा नाम चैटबॉट है, मैं आपकी मदद करने के लिए यहाँ हूँ।"
+    },
+    {
+      "question": "What is Artificial Intelligence? (variation 565)",
+      "answer": "Artificial Intelligence (AI) is the simulation of human intelligence processes by machines, including learning, reasoning, and self-correction."
+    },
+    {
+      "question": "भारत का प्रधानमंत्री कौन है? (variation 566)",
+      "answer": "भारत के प्रधानमंत्री नरेंद्र मोदी हैं।"
+    },
+    {
+      "question": "Tell me a joke (variation 567)",
+      "answer": "Why don’t scientists trust atoms? Because they make up everything!"
+    },
+    {
+      "question": "What is Machine Learning? (variation 568)",
+      "answer": "Machine Learning is a branch of AI that allows systems to learn from data, improve from experience, and make predictions."
+    },
+    {
+      "question": "Python क्या है? (variation 569)",
+      "answer": "Python एक high-level programming language है, जिसका इस्तेमाल web development, AI, data science और automation में किया जाता है।"
+    },
+    {
+      "question": "Bye (variation 570)",
+      "answer": "Goodbye! Have a wonderful day ahead."
+    },
+    {
+      "question": "Hello (variation 571)",
+      "answer": "Hi! How can I help you today?"
+    },
+    {
+      "question": "How are you? (variation 572)",
+      "answer": "I am doing well, thank you! How are you feeling today?"
+    },
+    {
+      "question": "What is your name? (variation 573)",
+      "answer": "I am an AI chatbot created to assist you with your queries."
+    },
+    {
+      "question": "तुम्हारा नाम क्या है? (variation 574)",
+      "answer": "मेरा नाम चैटबॉट है, मैं आपकी मदद करने के लिए यहाँ हूँ।"
+    },
+    {
+      "question": "What is Artificial Intelligence? (variation 575)",
+      "answer": "Artificial Intelligence (AI) is the simulation of human intelligence processes by machines, including learning, reasoning, and self-correction."
+    },
+    {
+      "question": "भारत का प्रधानमंत्री कौन है? (variation 576)",
+      "answer": "भारत के प्रधानमंत्री नरेंद्र मोदी हैं।"
+    },
+    {
+      "question": "Tell me a joke (variation 577)",
+      "answer": "Why don’t scientists trust atoms? Because they make up everything!"
+    },
+    {
+      "question": "What is Machine Learning? (variation 578)",
+      "answer": "Machine Learning is a branch of AI that allows systems to learn from data, improve from experience, and make predictions."
+    },
+    {
+      "question": "Python क्या है? (variation 579)",
+      "answer": "Python एक high-level programming language है, जिसका इस्तेमाल web development, AI, data science और automation में किया जाता है।"
+    },
+    {
+      "question": "Bye (variation 580)",
+      "answer": "Goodbye! Have a wonderful day ahead."
+    },
+    {
+      "question": "Hello (variation 581)",
+      "answer": "Hi! How can I help you today?"
+    },
+    {
+      "question": "How are you? (variation 582)",
+      "answer": "I am doing well, thank you! How are you feeling today?"
+    },
+    {
+      "question": "What is your name? (variation 583)",
+      "answer": "I am an AI chatbot created to assist you with your queries."
+    },
+    {
+      "question": "तुम्हारा नाम क्या है? (variation 584)",
+      "answer": "मेरा नाम चैटबॉट है, मैं आपकी मदद करने के लिए यहाँ हूँ।"
+    },
+    {
+      "question": "What is Artificial Intelligence? (variation 585)",
+      "answer": "Artificial Intelligence (AI) is the simulation of human intelligence processes by machines, including learning, reasoning, and self-correction."
+    },
+    {
+      "question": "भारत का प्रधानमंत्री कौन है? (variation 586)",
+      "answer": "भारत के प्रधानमंत्री नरेंद्र मोदी हैं।"
+    },
+    {
+      "question": "Tell me a joke (variation 587)",
+      "answer": "Why don’t scientists trust atoms? Because they make up everything!"
+    },
+    {
+      "question": "What is Machine Learning? (variation 588)",
+      "answer": "Machine Learning is a branch of AI that allows systems to learn from data, improve from experience, and make predictions."
+    },
+    {
+      "question": "Python क्या है? (variation 589)",
+      "answer": "Python एक high-level programming language है, जिसका इस्तेमाल web development, AI, data science और automation में किया जाता है।"
+    },
+    {
+      "question": "Bye (variation 590)",
+      "answer": "Goodbye! Have a wonderful day ahead."
+    },
+    {
+      "question": "Hello (variation 591)",
+      "answer": "Hi! How can I help you today?"
+    },
+    {
+      "question": "How are you? (variation 592)",
+      "answer": "I am doing well, thank you! How are you feeling today?"
+    },
+    {
+      "question": "What is your name? (variation 593)",
+      "answer": "I am an AI chatbot created to assist you with your queries."
+    },
+    {
+      "question": "तुम्हारा नाम क्या है? (variation 594)",
+      "answer": "मेरा नाम चैटबॉट है, मैं आपकी मदद करने के लिए यहाँ हूँ।"
+    },
+    {
+      "question": "What is Artificial Intelligence? (variation 595)",
+      "answer": "Artificial Intelligence (AI) is the simulation of human intelligence processes by machines, including learning, reasoning, and self-correction."
+    },
+    {
+      "question": "भारत का प्रधानमंत्री कौन है? (variation 596)",
+      "answer": "भारत के प्रधानमंत्री नरेंद्र मोदी हैं।"
+    },
+    {
+      "question": "Tell me a joke (variation 597)",
+      "answer": "Why don’t scientists trust atoms? Because they make up everything!"
+    },
+    {
+      "question": "What is Machine Learning? (variation 598)",
+      "answer": "Machine Learning is a branch of AI that allows systems to learn from data, improve from experience, and make predictions."
+    },
+    {
+      "question": "Python क्या है? (variation 599)",
+      "answer": "Python एक high-level programming language है, जिसका इस्तेमाल web development, AI, data science और automation में किया जाता है।"
+    },
+    {
+      "question": "Bye (variation 600)",
+      "answer": "Goodbye! Have a wonderful day ahead."
+    }
+  ]
+}
